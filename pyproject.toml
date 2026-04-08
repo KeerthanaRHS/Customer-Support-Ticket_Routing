@@ -1,0 +1,16 @@
+[project]
+name = "customer-support-ticket-routing"
+version = "0.1.0"
+description = "OpenEnv environment for customer support ticket routing"
+authors = [{name = "Keerthana"}]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "requests"
+]
+
+[tool.uvicorn]
+app = "app:app"
+host = "0.0.0.0"
+port = 7860
